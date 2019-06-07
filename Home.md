@@ -1,3 +1,5 @@
+# Documentação do projeto interdisciplinar Fantastic
+
 ## Resumo
 Esse é um projeto integrado da Fatec que é desenvolvido para ensino de idiomas com um diferencial de estar ligado a temas do cotidiano, podendo ser escolhidos pelos mesmos que usam. Usando como referência o aplicativo duolingo e sites de idiomas, como My English Online, segue um padrão de aprendizagem linear, focado em usuários de várias idades distintas, com um sistema de escolha dos temas para cada faixa etária de idades.
 
