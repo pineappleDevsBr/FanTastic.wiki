@@ -118,9 +118,9 @@ Aqui vai a foto
 
 **Ator Primário:** Usuário
 
-Pré-condição 
-Ter previamente escolhido a opção de cálculo.
-Cenário Principal:
+**Pré-condição:** Ter previamente escolhido a opção de cálculo.
+
+**Cenário Principal:**
  - O use case inicia quando o usuário seleciona uma das opções das medidas separatrizes.
  - Esse dado é passado para a fórmula usada no programa, retornando no final o resultado da medida separatriz escolhida.
  - O sistema encerra a operação 
@@ -145,7 +145,7 @@ Cenário Principal:
 
 **Pré-condição:** Ter previamente selecionado a opção de cálculo. 
 
-Cenário Principal:
+**Cenário Principal:**
  - O use case inicia quando o usuário clicar na opção de importar dados.
  - Aparecerá uma tela padrão onde que o usuário deve localizar o arquivo.
  - O sistema recebe e valida os dados passados.
