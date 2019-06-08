@@ -1,12 +1,19 @@
 ## Índice de casos de uso:
 
 **UC 001:** Cadastrar Usuário
+
 **UC 002:** Escolha da Conta
+
 **UC 003:** Adicionar Dados
+
 **UC 004:** Escolher Medidas Separatrizes
+
 **UC 005:** Importar Dados
+
 **UC 006:** Calcular os Dados
+
 **UC 007:** Exportar os Dados
+
 **UC 008:** Ligar Acessibilidade
 
 
@@ -52,6 +59,8 @@ Cenário Alternativo:
 Inclusão: Não possui
  
 Extensão: Não possui
+
+---
  
 **Caso de Uso – Escolha da Conta**
 ID: UC 002
@@ -74,6 +83,8 @@ Cenário Alternativo: Não possui
 Inclusão: Não possui
  
 Extensão: Não possui
+
+---
  
 **Caso de Uso – Adicionar os Dados**
 
@@ -96,6 +107,8 @@ Cenário Alternativo: Não possui
 Inclusão: Não possui 
  
 Extensão: Não possui 
+
+---
  
 **Caso de Uso – Escolher Medidas Separatrizes**
 
@@ -119,6 +132,8 @@ Cenário Alternativo:
 Inclusão: Não possui 
  
 Extensão: Não possui 
+
+---
   
 **Caso de Uso – Importar Dados**
 
@@ -149,6 +164,8 @@ Cenário Alternativo:
 Inclusão: Não possui 
  
 Extensão: Esse diagrama é usado apenas como uma opção. 
+
+---
 
 **Caso de Uso – Calcular os Dados**
 
@@ -190,7 +207,8 @@ Cenário Alternativo
 Inclusão: Não possui 
  
 Extensão: Não possui 
- 
+
+--- 
  
 **Caso de Uso – Exportar os Dados**
 
@@ -216,6 +234,8 @@ Inclusão: Não possui
  
 Extensão: Uma opção para o usuário.
  
+---
+
 **Caso de Uso – Ligar Acessibilidade**
 
 ID: UC 008
