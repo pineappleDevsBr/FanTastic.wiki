@@ -28,15 +28,15 @@ Aqui vai a foto
  
 **Caso de Uso – Cadastrar Usuário**
 
-ID: UC 001
+**ID:** UC 001
 
-Descrição: Este caso de uso tem por objetivo permitir o cadastro do usuário.
+**Descrição:** Este caso de uso tem por objetivo permitir o cadastro do usuário.
 
-Ator Primário: Usuário
+**Ator Primário:** Usuário
 
-Pré-condição: Não possui
+**Pré-condição:** Não possui
 
-Cenário Principal: 
+**Cenário Principal:**
  - O use case inicia quando o usuário seleciona a opção de cadastrar cliente 
  - O sistema carrega o formulário para cadastro de cliente 
  - O usuário informa os dados que são E-mail e Senha.
@@ -44,9 +44,9 @@ Cenário Principal:
  - O sistema confirma o cadastro do cliente 
  - O sistema encerra a operação
 
-Pós-condição: Não possui 
+**Pós-condição:** Não possui 
 
-Cenário Alternativo: 
+**Cenário Alternativo: **
 
 *a – Em qualquer momento o Usuário pode sair do sistema 
 
@@ -56,67 +56,67 @@ Cenário Alternativo:
 
 4a.2 O sistema retorna ao passo 3 do fluxo principal 
 
-Inclusão: Não possui
+**Inclusão:** Não possui
  
-Extensão: Não possui
+**Extensão:** Não possui
 
 ---
  
 **Caso de Uso – Escolha da Conta**
-ID: UC 002
+**ID:** UC 002
 
-Descrição: Este caso de uso tem por objetivo permitir o usuário selecionar o tipo de cálculo.
+**Descrição:** Este caso de uso tem por objetivo permitir o usuário selecionar o tipo de cálculo.
 
-Ator Primário: Usuário
+**Ator Primário:** Usuário
 
-Pré-condição: Não possui
+**Pré-condição:** Não possui
 
-Cenário Principal: 
+**Cenário Principal:**
  - O use case inicia quando o usuário seleciona a opção de cálculo.
  - O sistema irá enviar o usuário para a opção desejada.
  - O sistema encerra a operação.
 
-Pós-condição: Não possui 
+**Pós-condição:** Não possui 
 
-Cenário Alternativo: Não possui
+**Cenário Alternativo: Não possui**
 
-Inclusão: Não possui
+**Inclusão:** Não possui
  
-Extensão: Não possui
+**Extensão:** Não possui
 
 ---
  
 **Caso de Uso – Adicionar os Dados**
 
-ID: UC 003 
+**ID:** UC 003 
 
-Descrição: Este caso de uso tem por objetivo permitir o usuário adicionar os dados
+**Descrição:** Este caso de uso tem por objetivo permitir o usuário adicionar os dados
 
-Ator Primário: Usuário
+**Ator Primário:** Usuário
 
-Pré-condição: Ter previamente selecionado a opção de cálculo. 
+**Pré-condição:** Ter previamente selecionado a opção de cálculo. 
 
-Cenário Principal: 
+**Cenário Principal:**
  - O use case se inicia assim que o usuário começar a digitar os dados que serão usados.
  - O sistema encerra a operação.
 
-Pós-condição: Não possui 
+**Pós-condição:** Não possui 
 
-Cenário Alternativo: Não possui 
+**Cenário Alternativo: Não possui **
 
-Inclusão: Não possui 
+**Inclusão:** Não possui 
  
-Extensão: Não possui 
+**Extensão:** Não possui 
 
 ---
  
 **Caso de Uso – Escolher Medidas Separatrizes**
 
-ID: UC 004
+**ID:** UC 004
 
-Descrição: Este caso de uso tem por objetivo permitir o usuário escolher as medidas separatrizes para os cálculos.
+**Descrição:** Este caso de uso tem por objetivo permitir o usuário escolher as medidas separatrizes para os cálculos.
 
-Ator Primário: Usuário
+**Ator Primário:** Usuário
 
 Pré-condição 
 Ter previamente escolhido a opção de cálculo.
@@ -125,25 +125,25 @@ Cenário Principal:
  - Esse dado é passado para a fórmula usada no programa, retornando no final o resultado da medida separatriz escolhida.
  - O sistema encerra a operação 
 
-Pós-condição: Não possui 
+**Pós-condição:** Não possui 
 
-Cenário Alternativo:
+**Cenário Alternativo:**
 
-Inclusão: Não possui 
+**Inclusão:** Não possui 
  
-Extensão: Não possui 
+**Extensão:** Não possui 
 
 ---
   
 **Caso de Uso – Importar Dados**
 
-ID: UC 005
+**ID:** UC 005
 
-Descrição: Este caso de uso tem por objetivo permitir o usuário importar dados para os cálculos, caso não opte por colocar os dados manualmente.
+**Descrição:** Este caso de uso tem por objetivo permitir o usuário importar dados para os cálculos, caso não opte por colocar os dados manualmente.
 
-Ator Primário: Usuário
+**Ator Primário:** Usuário
 
-Pré-condição: Ter previamente selecionado a opção de cálculo. 
+**Pré-condição:** Ter previamente selecionado a opção de cálculo. 
 
 Cenário Principal:
  - O use case inicia quando o usuário clicar na opção de importar dados.
@@ -151,9 +151,9 @@ Cenário Principal:
  - O sistema recebe e valida os dados passados.
  - O sistema encerra a operação.
 
-Pós-condição: Não possui 
+**Pós-condição:** Não possui 
 
-Cenário Alternativo: 
+**Cenário Alternativo: **
 
 3a – Dados inválidos.
 
@@ -161,30 +161,30 @@ Cenário Alternativo:
 
 4a. 2 O sistema retorna ao passo do fluxo 1 principal
 
-Inclusão: Não possui 
+**Inclusão:** Não possui 
  
-Extensão: Esse diagrama é usado apenas como uma opção. 
+**Extensão:** Esse diagrama é usado apenas como uma opção. 
 
 ---
 
 **Caso de Uso – Calcular os Dados**
 
-ID: UC 006 
+**ID:** UC 006 
 
-Descrição: Este caso de uso tem por objetivo permitir o usuário começar os cálculos.
+**Descrição:** Este caso de uso tem por objetivo permitir o usuário começar os cálculos.
 
-Ator Primário: Usuário.
+**Ator Primário:** Usuário.
 
-Pré-condição: Ter previamente adicionado todos os dados corretamente.
+**Pré-condição:** Ter previamente adicionado todos os dados corretamente.
 
-Cenário Principal: 
+**Cenário Principal:**
  - O use case inicia quando o usuário clicar no botão calcular.
  - O sistema faz uma verificação se todos os campos foram preenchidos.
  - O sistema faz uma verificação se todos os dados foram colocados corretamente.
  - O sistema retorna os resultados.
  - O sistema encerra a operação.
 
-Pós-condição: Não possui 
+**Pós-condição:** Não possui 
 
 Cenário Alternativo 
 
@@ -204,57 +204,57 @@ Cenário Alternativo
 
 4b.2 O sistema mostra onde os dados estão inválidos.
 
-Inclusão: Não possui 
+**Inclusão:** Não possui 
  
-Extensão: Não possui 
+**Extensão:** Não possui 
 
 --- 
  
 **Caso de Uso – Exportar os Dados**
 
-ID: UC 007
+**ID:** UC 007
 
-Descrição: Este caso de uso tem por objetivo permitir o usuário exportar os resultados.
+**Descrição:** Este caso de uso tem por objetivo permitir o usuário exportar os resultados.
 
-Ator Primário: Usuário
+**Ator Primário:** Usuário
 
-Pré-condição: Ter previamente feito o UC 006.
+**Pré-condição:** Ter previamente feito o UC 006.
 
-Cenário Principal: 
+**Cenário Principal:**
  - O use case se inicia quando o usuário clicar em exportar os dados.
  - O sistema gerará uma tabela com os dados.
  - O usuário baixa a tabela.
  - O sistema encerra a operação.
 
-Pós-condição: Não possui 
+**Pós-condição:** Não possui 
 
-Cenário Alternativo: Não possui
+**Cenário Alternativo: Não possui**
  
-Inclusão: Não possui 
+**Inclusão:** Não possui 
  
-Extensão: Uma opção para o usuário.
+**Extensão:** Uma opção para o usuário.
  
 ---
 
 **Caso de Uso – Ligar Acessibilidade**
 
-ID: UC 008
+**ID:** UC 008
 
-Descrição: Este caso de uso tem por objetivo permitir o usuário ligar o módulo de acessibilidade.
+**Descrição:** Este caso de uso tem por objetivo permitir o usuário ligar o módulo de acessibilidade.
 
-Ator Primário: Usuário.
+**Ator Primário:** Usuário.
 
-Pré-condição: Não possui.
+**Pré-condição:** Não possui.
 
-Cenário Principal: 
+**Cenário Principal:**
  - O usuário clicará no botão para acessibilidade.
  - O sistema mudará de cor.
  - O sistema encerra a operação.
 
-Pós-condição: Não possui 
+**Pós-condição:** Não possui 
 
-Cenário Alternativo: Não possui 
+**Cenário Alternativo: Não possui **
 
-Inclusão: Não possui 
+**Inclusão:** Não possui 
  
-Extensão: Não possui 
+**Extensão:** Não possui 
