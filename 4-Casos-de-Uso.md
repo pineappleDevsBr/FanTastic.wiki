@@ -46,7 +46,7 @@ Aqui vai a foto
 
 **Pós-condição:** Não possui 
 
-**Cenário Alternativo: **
+**Cenário Alternativo:**
 
 *a – Em qualquer momento o Usuário pode sair do sistema 
 
@@ -78,7 +78,7 @@ Aqui vai a foto
 
 **Pós-condição:** Não possui 
 
-**Cenário Alternativo: Não possui**
+**Cenário Alternativo:** Não possui
 
 **Inclusão:** Não possui
  
@@ -102,7 +102,7 @@ Aqui vai a foto
 
 **Pós-condição:** Não possui 
 
-**Cenário Alternativo: Não possui **
+**Cenário Alternativo:** Não possui
 
 **Inclusão:** Não possui 
  
@@ -127,7 +127,7 @@ Cenário Principal:
 
 **Pós-condição:** Não possui 
 
-**Cenário Alternativo:**
+**Cenário Alternativo:** Não possui
 
 **Inclusão:** Não possui 
  
@@ -153,7 +153,7 @@ Cenário Principal:
 
 **Pós-condição:** Não possui 
 
-**Cenário Alternativo: **
+**Cenário Alternativo:**
 
 3a – Dados inválidos.
 
@@ -186,7 +186,7 @@ Cenário Principal:
 
 **Pós-condição:** Não possui 
 
-Cenário Alternativo 
+**Cenário Alternativo:**
 
 *a - Adicionando dados.
 
@@ -228,7 +228,7 @@ Cenário Alternativo
 
 **Pós-condição:** Não possui 
 
-**Cenário Alternativo: Não possui**
+**Cenário Alternativo**: Não possui
  
 **Inclusão:** Não possui 
  
@@ -253,7 +253,7 @@ Cenário Alternativo
 
 **Pós-condição:** Não possui 
 
-**Cenário Alternativo: Não possui **
+**Cenário Alternativo:** Não possui
 
 **Inclusão:** Não possui 
  
